@@ -1,0 +1,46 @@
+@media print {
+  /* Sembunyikan semua elemen yang ditandai .no-print */
+  .no-print {
+    display: none !important;
+  }
+
+  /* Atur agar konten laporan memenuhi halaman */
+  .print-container {
+    width: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  /* Coba sembunyikan header & footer default browser */
+  @page {
+    size: A4;
+    margin: 1.5cm; /* Beri margin pada kertas */
+  }
+
+  /* Sisanya biarkan sama */
+  body,
+  h1,
+  h2,
+  h3,
+  h4,
+  p,
+  td,
+  th {
+    color: #000 !important;
+    font-size: 11pt; /* Ukuran font standar untuk cetak */
+  }
+  h1 {
+    font-size: 18pt;
+  }
+  p {
+    font-size: 10pt;
+  }
+
+  .table-print {
+    box-shadow: none !important;
+    border: 1px solid #000 !important;
+  }
+  tr {
+    page-break-inside: avoid;
+  }
+}
